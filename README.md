@@ -29,3 +29,5 @@ Copyright © 2026 Saad Masood. [All rights reserved](LICENSE). No private code, 
 - [2026-08-27 — bounded state coordination and browser trial milestone](RESEARCH-2026-08-27.md)
 
 - [2026-11-02 — controlled trial and deployment-readiness checkpoint](RESEARCH-2026-11-02.md)
+
+- [2026-11-15 — V2.5 controlled preview and browser validation](RESEARCH-2026-11-15.md)
