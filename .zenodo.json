@@ -1,6 +1,6 @@
 {
-  "title": "USE: bounded state coordination and browser trial milestone",
-  "version": "historical-milestone-2026-08-27",
+  "title": "USE: controlled trial and deployment-readiness checkpoint",
+  "version": "historical-milestone-2026-11-02",
   "upload_type": "publication",
   "publication_type": "report",
   "creators": [
@@ -9,7 +9,7 @@
       "orcid": "0009-0005-0796-7198"
     }
   ],
-  "description": "Retrospective of 2026-08-27 (UTC) research milestone. On 26–27 August 2026 (UTC), the research advanced from separate state-analysis capabilities to a bounded, deterministic coordination prototype. A recorded live browser trial on 27 August exercised tab lifecycle observations and continuity across a worker restart. The retained account reports a bounded queue, no unexpected network activity observed and no unexpected browser actions reported or observed during that test. An additional merged end-to-end coordination milestone used a deterministic reference case and guardrail tests. The browser observation trial and deterministic coordination tests are separate forms of evidence. Neither establishes broad browser safety, real-world predictive accuracy, cross-device deployment, or authority to perform actions. Copyright © 2026 Saad Masood. All rights reserved. Select custom rights manually before publication.",
+  "description": "Retrospective of 2026-11-02 (UTC) research milestone. On 2 November 2026 (UTC), the development record documents expanded deterministic input-validation tests and a correction to the deployment schema contract. The merged checkpoint reports 3,976 passing local tests, including regression checks for compatibility between application expectations and the intended deployment schema. This is a historical software validation count, not an independently rerun result. Live database connectivity and deployment readiness were not established by that checkpoint. No live migration or data change was performed as part of the recorded correction. The result supports further controlled trials but does not establish production readiness or human-user outcomes. Copyright © 2026 Saad Masood. All rights reserved. Select custom rights manually before publication.",
   "keywords": [
     "Universal State Engine",
     "state analysis",
