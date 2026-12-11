@@ -1,0 +1,3 @@
+# Publication plan
+
+Status: initial public communication space; no Zenodo deposit or DOI is asserted. Prepare a public-safe retrospective from verified dated records, with original research dates distinguished from public release dates. Keep confidential architecture out of all public artifacts. Retain negative findings and scope limitations where approved. Obtain owner approval of exact content and license before publishing a tagged release or a Zenodo deposit. Use independent version records for subsequent substantive advances. After publication, verify DOI and synchronize citation metadata. No backdating of unpublished work.
