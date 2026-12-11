@@ -1,6 +1,6 @@
 {
-  "title": "Universal State Engine: an evidence-aware state-analysis research prospectus",
-  "version": "historical-milestone-2026-06-18",
+  "title": "USE: controlled preview and validation milestone",
+  "version": "historical-milestone-2026-08-25",
   "upload_type": "publication",
   "publication_type": "report",
   "creators": [
@@ -9,10 +9,10 @@
       "orcid": "0009-0005-0796-7198"
     }
   ],
-  "description": "Historical research retrospective of the 2026-06-18 milestone. This date identifies research activity, not earlier public publication. See the report for scope and limitations. No private implementation is included. Copyright © 2026 Saad Masood. All rights reserved. Manual deposit: select and verify the custom rights statement before publication.",
+  "description": "Retrospective of 2026-08-25 (UTC) research milestone. From 16 to 25 August 2026 (UTC), development advanced through a controlled browser-facing alpha, review workflows, data integrity and guarded preview testing. The 25 August merged checkpoint documents a controlled validation suite covering 29 of 29 non-protected routes and 43 observations. The scope was preview and observation, not autonomous action. These counts describe the recorded coverage of that suite, not independent proof of every application behavior. Historical validation records were inspected; the original test executions were not repeated. Copyright © 2026 Saad Masood. All rights reserved. Select custom rights manually before publication.",
   "keywords": [
     "Universal State Engine",
-    "computational state",
+    "state analysis",
     "software validation"
   ],
   "language": "eng"

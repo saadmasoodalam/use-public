@@ -23,3 +23,5 @@ Copyright © 2026 Saad Masood. [All rights reserved](LICENSE). No private code, 
 ## Historical research record
 
 [Read the retrospective report](RESEARCH-REPORT.md) — original milestone 2026-06-18. Zenodo archive not yet issued.
+
+- [2026-08-25 — controlled preview and validation milestone](RESEARCH-2026-08-25.md)
