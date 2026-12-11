@@ -1,6 +1,6 @@
 {
-  "title": "USE: controlled preview and validation milestone",
-  "version": "historical-milestone-2026-08-25",
+  "title": "USE: bounded state coordination and browser trial milestone",
+  "version": "historical-milestone-2026-08-27",
   "upload_type": "publication",
   "publication_type": "report",
   "creators": [
@@ -9,7 +9,7 @@
       "orcid": "0009-0005-0796-7198"
     }
   ],
-  "description": "Retrospective of 2026-08-25 (UTC) research milestone. From 16 to 25 August 2026 (UTC), development advanced through a controlled browser-facing alpha, review workflows, data integrity and guarded preview testing. The 25 August merged checkpoint documents a controlled validation suite covering 29 of 29 non-protected routes and 43 observations. The scope was preview and observation, not autonomous action. These counts describe the recorded coverage of that suite, not independent proof of every application behavior. Historical validation records were inspected; the original test executions were not repeated. Copyright © 2026 Saad Masood. All rights reserved. Select custom rights manually before publication.",
+  "description": "Retrospective of 2026-08-27 (UTC) research milestone. On 26–27 August 2026 (UTC), the research advanced from separate state-analysis capabilities to a bounded, deterministic coordination prototype. A recorded live browser trial on 27 August exercised tab lifecycle observations and continuity across a worker restart. The retained account reports a bounded queue, no unexpected network activity observed and no unexpected browser actions reported or observed during that test. An additional merged end-to-end coordination milestone used a deterministic reference case and guardrail tests. The browser observation trial and deterministic coordination tests are separate forms of evidence. Neither establishes broad browser safety, real-world predictive accuracy, cross-device deployment, or authority to perform actions. Copyright © 2026 Saad Masood. All rights reserved. Select custom rights manually before publication.",
   "keywords": [
     "Universal State Engine",
     "state analysis",
