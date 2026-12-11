@@ -10,7 +10,7 @@ USE investigates how state and state transformation can be represented in comput
 
 ## Research status
 
-Ongoing research. This overview makes no claim of a validated implementation, general superiority, or published performance results. Public papers and dated research retrospectives will be added only after technical and confidentiality review. No Zenodo DOI has been assigned to this overview.
+Ongoing research. This overview makes no claim of a validated implementation, general superiority, or published performance results. Read the [historical research report](RESEARCH-REPORT.md), documenting the initial prototype milestone. No Zenodo DOI has been assigned to this overview.
 
 See [disclosure boundaries](DISCLOSURE.md), [publication plan](PUBLICATION.md) and [citation metadata](CITATION.cff).
 
@@ -19,3 +19,7 @@ See [disclosure boundaries](DISCLOSURE.md), [publication plan](PUBLICATION.md) a
 [UBL](https://github.com/saadmasoodalam/ubl-public) · [UIN](https://github.com/saadmasoodalam/uin-public)
 
 All rights reserved unless explicitly licensed. No private code, architecture or license to underlying inventions is provided by this repository.
+
+## Historical research record
+
+[Read the retrospective report](RESEARCH-REPORT.md) — original milestone 2026-06-18. Zenodo archive not yet issued.

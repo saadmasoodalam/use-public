@@ -1,3 +1,8 @@
-# Publication plan
+# Publication checkpoint
 
-Status: initial public communication space; no Zenodo deposit or DOI is asserted. Prepare a public-safe retrospective from verified dated records, with original research dates distinguished from public release dates. Keep confidential architecture out of all public artifacts. Retain negative findings and scope limitations where approved. Obtain owner approval of exact content and license before publishing a tagged release or a Zenodo deposit. Use independent version records for subsequent substantive advances. After publication, verify DOI and synchronize citation metadata. No backdating of unpublished work.
+Public retrospective report: [RESEARCH-REPORT.md](RESEARCH-REPORT.md).
+Historical milestone: 2026-06-18.
+Proposed GitHub tag: `historical-milestone-2026-06-18`.
+Publication date: use the real first public availability date, not the milestone date.
+
+The report is public on GitHub. A tagged release and Zenodo record remain pending. No DOI yet. No reuse license has been granted; author must approve a license before enabling automatic Zenodo archival or publishing a manual deposit. Zenodo defaults to CC BY 4.0; do not silently accept that default. Preserve any subsequent Zenodo version DOI and concept DOI in the citation metadata. Do not include private source, architecture or raw evidence.

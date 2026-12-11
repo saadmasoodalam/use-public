@@ -1,17 +1,19 @@
 {
-  "title": "Universal State Engine — Public Research Overview",
+  "title": "Universal State Engine: an evidence-aware state-analysis research prospectus",
+  "version": "historical-milestone-2026-06-18",
   "upload_type": "publication",
-  "publication_type": "other",
+  "publication_type": "report",
   "creators": [
     {
       "name": "Masood, Saad",
       "orcid": "0009-0005-0796-7198"
     }
   ],
-  "description": "Public research overview for an ongoing independent research initiative. The underlying engine and confidential architecture are not included. Publication requires review and selection of license.",
+  "description": "Historical research retrospective of the 2026-06-18 milestone. This date identifies research activity, not earlier public publication. See the report for scope and limitations. No private implementation is included.",
   "keywords": [
     "Universal State Engine",
     "computational state",
-    "research overview"
-  ]
+    "software validation"
+  ],
+  "language": "eng"
 }
