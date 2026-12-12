@@ -1,15 +1,16 @@
 cff-version: 1.2.0
-title: "USE: controlled preview and validation milestone"
+title: "Universal State Engine: controlled preview and validation milestone"
 message: "Cite the corresponding research snapshot and its DOI once assigned."
 authors:
   - family-names: Masood
     given-names: Saad
     orcid: "https://orcid.org/0009-0005-0796-7198"
 version: "historical-milestone-2026-08-25"
+license: CC-BY-NC-ND-4.0
 repository-code: "https://github.com/saadmasoodalam/use-public"
 preferred-citation:
   type: report
-  title: "USE: controlled preview and validation milestone"
+  title: "Universal State Engine: controlled preview and validation milestone"
   authors:
     - family-names: Masood
       given-names: Saad

@@ -10,7 +10,7 @@ USE investigates how state and state transformation can be represented in comput
 
 ## Research status
 
-Ongoing research. This overview makes no claim of a validated implementation, general superiority, or published performance results. Read the [historical research report](RESEARCH-REPORT.md), documenting the initial prototype milestone. No Zenodo DOI has been assigned to this overview.
+Ongoing research. The research reports describe bounded historical software validation, not general superiority or real-world predictive validity. Read the [historical research report](RESEARCH-REPORT.md), documenting the initial prototype milestone. The initial research report is [archived on Zenodo](https://zenodo.org/records/25109968).
 
 See [disclosure boundaries](DISCLOSURE.md), [publication plan](PUBLICATION.md) and [citation metadata](CITATION.cff).
 
@@ -18,10 +18,10 @@ See [disclosure boundaries](DISCLOSURE.md), [publication plan](PUBLICATION.md) a
 
 [UBL](https://github.com/saadmasoodalam/ubl-public) · [UIN](https://github.com/saadmasoodalam/uin-public)
 
-Copyright © 2026 Saad Masood. [All rights reserved](LICENSE). No private code, architecture or license to underlying inventions is provided by this repository.
+Copyright © 2026 Saad Masood. [CC BY-NC-ND 4.0 for public research documentation](LICENSE). No private code, architecture or license to underlying inventions is provided by this repository.
 
 ## Historical research record
 
-[Read the retrospective report](RESEARCH-REPORT.md) — original milestone 2026-06-18. Zenodo archive not yet issued.
+[Read the retrospective report](RESEARCH-REPORT.md) — original milestone 2026-06-18. [June publication](https://zenodo.org/records/25109968). Published 12 December 2026.
 
 - [2026-08-25 — controlled preview and validation milestone](RESEARCH-2026-08-25.md)

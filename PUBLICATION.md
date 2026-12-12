@@ -1,8 +1,9 @@
 # Publication checkpoint
 
 Historical milestone: 2026-08-25 (UTC).
-Report: [RESEARCH-2026-08-25.md](RESEARCH-2026-08-25.md).
-Proposed version: historical-milestone-2026-08-25.
-First public availability: use the actual publication date, not the milestone date.
+Proposed GitHub tag: `historical-milestone-2026-08-25`.
+Publication date: actual first public availability, not historical milestone date.
 
-Manual Zenodo deposit only; select the owner-approved custom All rights reserved statement before publishing. See [LICENSE](LICENSE). Metadata text alone does not establish the Zenodo license. Do not automatically ingest a GitHub release unless compatible rights have been verified. No DOI assigned. No confidential implementation or raw evidence included.
+Prior June archive: https://zenodo.org/records/25109968. Publication and description verified in Zenodo dashboard; full record license and concept DOI not independently inspected yet.
+
+Public documentation license: CC BY-NC-ND 4.0, explicitly specified in .zenodo.json; verify actual rights and version grouping after ingestion. Private research and implementation excluded. August DOI pending. UBL excluded from this policy.

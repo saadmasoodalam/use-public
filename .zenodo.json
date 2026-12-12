@@ -1,5 +1,5 @@
 {
-  "title": "USE: controlled preview and validation milestone",
+  "title": "Universal State Engine: controlled preview and validation milestone",
   "version": "historical-milestone-2026-08-25",
   "upload_type": "publication",
   "publication_type": "report",
@@ -9,11 +9,16 @@
       "orcid": "0009-0005-0796-7198"
     }
   ],
-  "description": "Retrospective of 2026-08-25 (UTC) research milestone. From 16 to 25 August 2026 (UTC), development advanced through a controlled browser-facing alpha, review workflows, data integrity and guarded preview testing. The 25 August merged checkpoint documents a controlled validation suite covering 29 of 29 non-protected routes and 43 observations. The scope was preview and observation, not autonomous action. These counts describe the recorded coverage of that suite, not independent proof of every application behavior. Historical validation records were inspected; the original test executions were not repeated. Copyright © 2026 Saad Masood. All rights reserved. Select custom rights manually before publication.",
+  "description": "<p>Universal State Engine (USE) is an independent research initiative investigating evidence-aware computational state analysis and guarded action recommendations. The project explores how adaptive software can distinguish observed evidence, inferred state, uncertainty, readiness and authorization before downstream action, while preserving auditable boundaries.</p><p>This retrospective documents the development milestone of 25 August 2026 (UTC). Following the June stable prototype, research progressed through a controlled browser-facing alpha, review workflows, data integrity and guarded preview testing. The merged validation checkpoint records coverage of 29 of 29 non-protected routes and 43 observations. These figures describe the scope of the recorded validation suite, not independent proof of every application behavior. The scope was preview and observation, not autonomous execution. Historical development records were inspected; tests were not rerun for this publication.</p><p>Confidential architecture, algorithms, private schemas and implementation mechanisms remain excluded. This archive does not establish predictive accuracy, comparative superiority or general production readiness. The research milestone predates public publication.</p><p>Previous archived milestone: <a href=\"https://zenodo.org/records/25109968\">June stable prototype research prospectus</a>. Technical criticism, prior art and collaboration are welcome through <a href=\"https://github.com/saadmasoodalam/use-public/discussions\">USE GitHub Discussions</a>.</p><p>Copyright © 2026 Saad Masood. Public research documentation is licensed under CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). All rights not expressly granted are reserved. Confidential architecture, proprietary algorithms, unpublished research, private implementations and patent rights are not licensed. Third-party materials retain their applicable licenses.</p>",
   "keywords": [
     "Universal State Engine",
-    "state analysis",
-    "software validation"
+    "state representation",
+    "evidence-aware computing",
+    "software validation",
+    "controlled preview",
+    "adaptive systems",
+    "auditability"
   ],
-  "language": "eng"
+  "language": "eng",
+  "license": "cc-by-nc-nd-4.0"
 }
