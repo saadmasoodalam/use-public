@@ -1,5 +1,5 @@
 {
-  "title": "USE: bounded state coordination and browser trial milestone",
+  "title": "Universal State Engine: bounded state coordination and browser trial milestone",
   "version": "historical-milestone-2026-08-27",
   "upload_type": "publication",
   "publication_type": "report",
@@ -9,11 +9,16 @@
       "orcid": "0009-0005-0796-7198"
     }
   ],
-  "description": "Retrospective of 2026-08-27 (UTC) research milestone. On 26–27 August 2026 (UTC), the research advanced from separate state-analysis capabilities to a bounded, deterministic coordination prototype. A recorded live browser trial on 27 August exercised tab lifecycle observations and continuity across a worker restart. The retained account reports a bounded queue, no unexpected network activity observed and no unexpected browser actions reported or observed during that test. An additional merged end-to-end coordination milestone used a deterministic reference case and guardrail tests. The browser observation trial and deterministic coordination tests are separate forms of evidence. Neither establishes broad browser safety, real-world predictive accuracy, cross-device deployment, or authority to perform actions. Copyright © 2026 Saad Masood. All rights reserved. Select custom rights manually before publication.",
+  "description": "<p>Universal State Engine (USE) is an independent research initiative investigating evidence-aware computational state analysis and guarded action recommendations. The project explores how adaptive systems can distinguish observation, inferred state, uncertainty, readiness and authorization before downstream action.</p><p>This retrospective documents the 27 August 2026 (UTC) milestone. Development advanced from separate state-analysis capabilities to a bounded deterministic coordination prototype. A recorded live browser trial exercised tab lifecycle observations and continuity across a worker restart. The retained account reports a bounded queue, no unexpected network activity observed, and no unexpected browser actions reported or observed during the trial. A separately documented merged coordination milestone used an end-to-end deterministic reference case and guardrail tests.</p><p>The browser observation trial and deterministic coordination tests provide distinct forms of historical evidence; they do not establish broad browser safety, cross-device deployment, general predictive validity or autonomous execution authority. The retained records were inspected; the original trials were not repeated for this publication. Confidential architecture and implementation remain excluded.</p><p>Previous archived milestones: <a href=\"https://zenodo.org/records/25109968\">June stable prototype</a> and <a href=\"https://zenodo.org/records/25133885\">25 August controlled preview and validation</a>. Technical criticism, prior art and collaboration are welcome through <a href=\"https://github.com/saadmasoodalam/use-public/discussions\">USE GitHub Discussions</a>.</p><p>Copyright © 2026 Saad Masood. Public research documentation is licensed under CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). All rights not expressly granted are reserved. Confidential architecture, proprietary algorithms, unpublished research, private implementations and patent rights are not licensed. Third-party materials retain their applicable licenses.</p>",
   "keywords": [
     "Universal State Engine",
-    "state analysis",
-    "software validation"
+    "state coordination",
+    "evidence-aware computing",
+    "software validation",
+    "browser lifecycle",
+    "deterministic systems",
+    "auditability"
   ],
-  "language": "eng"
+  "language": "eng",
+  "license": "cc-by-nc-nd-4.0"
 }
