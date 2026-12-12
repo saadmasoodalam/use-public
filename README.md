@@ -18,7 +18,7 @@ See [disclosure boundaries](DISCLOSURE.md), [publication plan](PUBLICATION.md) a
 
 [UBL](https://github.com/saadmasoodalam/ubl-public) · [UIN](https://github.com/saadmasoodalam/uin-public)
 
-Copyright © 2026 Saad Masood. [All rights reserved](LICENSE). No private code, architecture or license to underlying inventions is provided by this repository.
+Copyright © 2026 Saad Masood. [CC BY-NC-ND 4.0 for public research documentation](LICENSE). No private code, architecture or license to underlying inventions is provided by this repository.
 
 ## Historical research record
 

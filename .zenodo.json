@@ -9,11 +9,16 @@
       "orcid": "0009-0005-0796-7198"
     }
   ],
-  "description": "Historical research retrospective of the 2026-06-18 milestone. This date identifies research activity, not earlier public publication. See the report for scope and limitations. No private implementation is included. Copyright © 2026 Saad Masood. All rights reserved. Manual deposit: select and verify the custom rights statement before publication.",
+  "description": "<p>Universal State Engine (USE) is an independent research initiative investigating evidence-aware computational state analysis and guarded action recommendations. The central research question is how adaptive systems can distinguish observed evidence, inferred state, uncertainty, readiness and permission before downstream action. The project explores auditable state representation, consistency of transitions and explicit boundaries between analysis and authorized action.</p><p>This inaugural retrospective documents the stable prototype milestone dated 18 June 2026 (Pakistan time). The historical repository reports 334 passing automated tests spanning engine, model, runtime integration, persistence and API behavior, including an isolated end-to-end smoke test. The retained automated test workflow shows success; the original job log is no longer retrievable, so the test count remains author-reported. This is a bounded software validation milestone, not evidence of general predictive accuracy, autonomous execution, comparative superiority or real-world effectiveness.</p><p>The archive preserves the original research milestone without disclosing protected architecture, proprietary algorithms, private schemas, implementation or confidential research. It is a retrospective published after the research was performed. Constructive criticism, prior art and collaboration are welcome through <a href=\"https://github.com/saadmasoodalam/use-public/discussions\">USE GitHub Discussions</a>.</p><p>Copyright © 2026 Saad Masood. Public research documentation is licensed under CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). All rights not expressly granted are reserved. Confidential architecture, proprietary algorithms, unpublished research, private implementations and patent rights are not licensed. Third-party materials retain their applicable licenses.</p>",
   "keywords": [
     "Universal State Engine",
-    "computational state",
-    "software validation"
+    "state representation",
+    "evidence-aware computing",
+    "software validation",
+    "adaptive systems",
+    "auditability",
+    "human-centered AI"
   ],
-  "language": "eng"
+  "language": "eng",
+  "license": "cc-by-nc-nd-4.0"
 }
