@@ -1,5 +1,5 @@
 {
-  "title": "USE: controlled trial and deployment-readiness checkpoint",
+  "title": "Universal State Engine: controlled trial and deployment-readiness checkpoint",
   "version": "historical-milestone-2026-11-02",
   "upload_type": "publication",
   "publication_type": "report",
@@ -9,11 +9,16 @@
       "orcid": "0009-0005-0796-7198"
     }
   ],
-  "description": "Retrospective of 2026-11-02 (UTC) research milestone. On 2 November 2026 (UTC), the development record documents expanded deterministic input-validation tests and a correction to the deployment schema contract. The merged checkpoint reports 3,976 passing local tests, including regression checks for compatibility between application expectations and the intended deployment schema. This is a historical software validation count, not an independently rerun result. Live database connectivity and deployment readiness were not established by that checkpoint. No live migration or data change was performed as part of the recorded correction. The result supports further controlled trials but does not establish production readiness or human-user outcomes. Copyright © 2026 Saad Masood. All rights reserved. Select custom rights manually before publication.",
+  "description": "<p>Universal State Engine (USE) is an independent research initiative investigating evidence-aware computational state analysis and guarded action recommendations. The research explores the separation of observed evidence, inferred state, uncertainty, readiness and authorization before downstream action.</p><p>This retrospective documents the 2 November 2026 (UTC) milestone. Following the August controlled preview and bounded coordination milestones, the development record documents expanded deterministic input-validation tests and a correction to the deployment schema contract. The merged checkpoint reports 3,976 passing local tests, including regression checks for compatibility between application expectations and the intended deployment schema.</p><p>These figures are historical author-reported software validation results, not independently rerun tests or evidence of general predictive accuracy. Live database connectivity and production deployment readiness were not established at this checkpoint. No live migration or data change was performed during the recorded correction. The findings support further controlled trials without establishing human-user outcomes or autonomous execution capability. Confidential architecture and implementation remain excluded.</p><p>Previous archived milestones: <a href=\"https://zenodo.org/records/25109968\">June stable prototype</a>, <a href=\"https://zenodo.org/records/25133885\">25 August controlled preview</a> and <a href=\"https://zenodo.org/records/25135427\">27 August bounded coordination and browser trial</a>. Technical criticism, prior art and collaboration are welcome through <a href=\"https://github.com/saadmasoodalam/use-public/discussions\">USE GitHub Discussions</a>.</p><p>Copyright © 2026 Saad Masood. Public research documentation is licensed under CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). All rights not expressly granted are reserved. Confidential architecture, proprietary algorithms, unpublished research, private implementations and patent rights are not licensed. Third-party materials retain their applicable licenses.</p>",
   "keywords": [
     "Universal State Engine",
-    "state analysis",
-    "software validation"
+    "state representation",
+    "evidence-aware computing",
+    "software validation",
+    "regression testing",
+    "deployment readiness",
+    "auditability"
   ],
-  "language": "eng"
+  "language": "eng",
+  "license": "cc-by-nc-nd-4.0"
 }
