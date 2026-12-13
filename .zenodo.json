@@ -1,5 +1,5 @@
 {
-  "title": "USE: V2.5 controlled preview and browser validation",
+  "title": "Universal State Engine: V2.5 controlled preview and browser validation",
   "version": "historical-milestone-2026-11-15",
   "upload_type": "publication",
   "publication_type": "report",
@@ -9,11 +9,17 @@
       "orcid": "0009-0005-0796-7198"
     }
   ],
-  "description": "Retrospective of 2026-11-15 (UTC) research milestone. The development record for 14–15 November 2026 (UTC) documents progression from an explicit-input preview workflow through local validation and a responsive browser workspace. The 15 November merged V2.5 checkpoint reports 4,302 passing Python tests and 19 Chromium workflow checks, including desktop and mobile operation. The merged review records successful mandatory software and browser CI and subsequent browser verification against the exact deployed revision. The tested preview handled incomplete inputs, invalid settings, stale results, errors and explicit report export. The documented successful flows involved no external browser requests or browser storage. These are author-reported historical results based on inspected development records; no fresh test run or deployment audit was performed for this retrospective. Durable database readiness remained deferred. Numerical or rule-based preview outputs are not demonstrated predictions of real-world events. No autonomous execution layer is claimed. Copyright © 2026 Saad Masood. All rights reserved. Select custom rights manually before publication.",
+  "description": "<p>Universal State Engine (USE) is an independent research initiative investigating evidence-aware computational state analysis and guarded action recommendations. The project explores how adaptive systems can distinguish observation, inferred state, uncertainty, readiness and authorization before downstream action.</p><p>This retrospective documents the 15 November 2026 (UTC) V2.5 milestone. Development progressed from explicit-input preview workflows through local validation to a responsive browser workspace. The merged checkpoint reports 4,302 passing Python tests and 19 Chromium workflow checks, including desktop and mobile operation. Mandatory software and browser continuous integration succeeded, and browser verification was reported against the exact deployed revision.</p><p>Recorded preview checks covered incomplete inputs, invalid settings, stale results, errors and explicit report export. The documented successful flows involved no external browser requests or browser storage. Durable database readiness remained deferred. These are author-reported historical validation results based on inspected development records, not independently repeated experiments or a fresh deployment audit. They do not establish general predictive validity, production readiness, comparative performance or autonomous execution capability. Confidential architecture and implementation remain excluded.</p><p>Previous archived milestones: <a href=\"https://zenodo.org/records/25109968\">June stable prototype</a>, <a href=\"https://zenodo.org/records/25133885\">25 August controlled preview</a>, <a href=\"https://zenodo.org/records/25135427\">27 August bounded coordination</a> and <a href=\"https://zenodo.org/records/25160483\">2 November expanded validation</a>. Technical criticism, prior art and collaboration are welcome through <a href=\"https://github.com/saadmasoodalam/use-public/discussions\">USE GitHub Discussions</a>.</p><p>Copyright © 2026 Saad Masood. Public research documentation is licensed under CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). All rights not expressly granted are reserved. Confidential architecture, proprietary algorithms, unpublished research, private implementations and patent rights are not licensed. Third-party materials retain their applicable licenses.</p>",
   "keywords": [
     "Universal State Engine",
-    "state analysis",
-    "software validation"
+    "state representation",
+    "evidence-aware computing",
+    "software validation",
+    "browser validation",
+    "controlled preview",
+    "regression testing",
+    "auditability"
   ],
-  "language": "eng"
+  "language": "eng",
+  "license": "cc-by-nc-nd-4.0"
 }
