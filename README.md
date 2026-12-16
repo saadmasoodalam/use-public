@@ -4,6 +4,10 @@ Independent research by **Saad Masood** · [ORCID](https://orcid.org/0009-0005-0
 
 USE investigates how state and state transformation can be represented in computational systems. This repository is a public research communication space, not a release of the engine or its underlying architecture.
 
+## Support independent research
+
+If you find this work useful, you can [support Saad Masood's independent research on Patreon](https://www.patreon.com/cw/SaadMasoodAlam). Voluntary contributions help sustain development, computing resources, testing and research publication. Existing public research remains accessible; support does not confer ownership, decision-making authority or access to private intellectual property.
+
 ## Participate
 
 [GitHub Discussions](https://github.com/saadmasoodalam/use-public/discussions) is the primary channel for research questions, prior-art references, constructive criticism and collaboration proposals. For confidential inquiries, see [CONTACT.md](CONTACT.md).
